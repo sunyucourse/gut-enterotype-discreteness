@@ -1,0 +1,5 @@
+n_dedup,delta,null_mean,null_sd,null_ok,p,d_star,arm,n_samples,n_subjects,block,map_rate,note
+15388.0,0.1198650917645,0.0046705216400351,0.0047711162960524,200.0,0.0049751243781094,0.116836812222433,agp_full_dedup,15388,15388.0,,,"n_samples corrected to fitted n (v5.1 display fix); pool 19,201"
+,,,,,,,prjeb11419_dedup,1536,,PRJEB11419|US,0.0,mapping below 95% gate -> not executed
+,,,,,,,prjeb11419_dedup,1248,,PRJEB11419|GB,0.0,mapping below 95% gate -> not executed
+,,,,,,,prjeb11419_dedup,1709,,PRJEB11419|unknown,0.101813926272674,mapping below 95% gate -> not executed

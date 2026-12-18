@@ -1,0 +1,10 @@
+Arm	Question	Scope	Outcome
+Main line	continuous or discrete within homogeneous populations?	40 adjudicable blocks (n ≥ 1,000), 2 independent biobanks	40/40 discrete (each p ≤ 0.005); biobank-level rule satisfied
+Secondary tier (amendment D-C1-4)	does the verdict extend below the adjudication threshold?	44 blocks, 500 ≤ n < 1,000 (30,560 samples); one-sided reading	40/44 discrete; 4 indeterminate (never continuous); ≈2 expected under universal continuity
+OTU reprocessing (D0X1)	pipeline/resolution artifact?	6 computable shared blocks	6/6 discrete, zero flips (consistent); 29 blocks non-computable (declared)
+AGP covariate arm	reducible to questionnaire covariates?	259 strata declared, 55 runnable	55/55 remain discrete (consistent)
+Shotgun covariate arm	reducible to clinical covariates?	9 runnable strata, 5 studies	7/9 persist; 2 birth-cohort strata dissolve (artifact isolated); MetaCardis disease strata indeterminate
+Pooling demonstration	can pooled mega-cohorts adjudicate the question?	5 shotgun cohorts pooled without homogenization (7,335 samples)	pooled Δ +1.08 nats (p ≤ 0.005), 3× the within-cohort median: pooling fabricates apparent types (descriptive)
+Exploratory health arm (D-C1-5)	does minority-type membership carry disease signal?	7-test discovery panel (HMP, MetaCardis) + 4 validation tests (3 never-adjudicated cohorts)	hypothesis-generating: T2D OR 1.84 (FDR-significant); 4/4 validation tests direction-concordant
+Dwell arm, daily cohort	are intermediate states shorter-lived?	709 samples, 20 subjects, 44 d	untestable (zero intermediates under locked fit); descriptor: 0/20 subjects switch
+Dwell arm, AGP repeats	are intermediate states shorter-lived?	3,420 samples, 955 subjects	untestable (median run span 0 d); descriptor: 23.3% of transitions via intermediates

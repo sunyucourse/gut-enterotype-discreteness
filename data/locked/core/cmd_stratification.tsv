@@ -1,0 +1,76 @@
+study	axis	level	n	runnable	note	proper_subset
+MetaCardis_2020_a	study_condition	control	642	False	under_n_min_descriptive	True
+MetaCardis_2020_a	study_condition	T2D	550	False	under_n_min_descriptive	True
+MetaCardis_2020_a	study_condition	IGT	275	False	under_n_min_descriptive	True
+MetaCardis_2020_a	study_condition	CAD	269	False	under_n_min_descriptive	True
+MetaCardis_2020_a	study_condition	HF	95	False	below_machinery_min	True
+MetaCardis_2020_a	age_category	adult	1523	True	RUN: n=1523 dT=+0.751 null=-0.268 p=0.0050 -> discrete	True
+MetaCardis_2020_a	age_category	senior	308	False	under_n_min_descriptive	True
+MetaCardis_2020_a	gender	female	738	False	under_n_min_descriptive	True
+MetaCardis_2020_a	gender	male	579	False	under_n_min_descriptive	True
+MetaCardis_2020_a	gender	nan	514	False	under_n_min_descriptive	True
+MetaCardis_2020_a	non_westernized	no	1831	False	equals_full_block	False
+MetaCardis_2020_a	antibiotics_current_use	no	944	False	under_n_min_descriptive	True
+MetaCardis_2020_a	antibiotics_current_use	yes	783	False	under_n_min_descriptive	True
+MetaCardis_2020_a	antibiotics_current_use	nan	104	False	below_machinery_min	True
+MetaCardis_2020_a	sequencing_platform	IonProton	1831	False	equals_full_block	False
+MetaCardis_2020_a	DNA_extraction_kit	nan	1831	False	equals_full_block	False
+MetaCardis_2020_a	country	FRA	758	False	under_n_min_descriptive	True
+MetaCardis_2020_a	country	DEU	559	False	under_n_min_descriptive	True
+MetaCardis_2020_a	country	DNK	514	False	under_n_min_descriptive	True
+MetaCardis_2020_a	smoker	no	1118	True	RUN: n=1118 dT=+0.033 null=-0.399 p=0.0050 -> discrete	True
+MetaCardis_2020_a	smoker	nan	528	False	under_n_min_descriptive	True
+MetaCardis_2020_a	smoker	yes	185	False	below_machinery_min	True
+ShaoY_2019	study_condition	control	1644	False	equals_full_block	False
+ShaoY_2019	age_category	newborn	1470	True	RUN: n=1470 dT=-1.234 null=-0.253 p=1.0000 -> continuous	True
+ShaoY_2019	age_category	adult	174	False	below_machinery_min	True
+ShaoY_2019	gender	male	781	False	under_n_min_descriptive	True
+ShaoY_2019	gender	female	773	False	under_n_min_descriptive	True
+ShaoY_2019	gender	nan	90	False	below_machinery_min	True
+ShaoY_2019	non_westernized	no	1644	False	equals_full_block	False
+ShaoY_2019	antibiotics_current_use	no	1122	True	RUN: n=1122 dT=-17.389 null=-0.348 p=1.0000 -> continuous	True
+ShaoY_2019	antibiotics_current_use	yes	311	False	under_n_min_descriptive	True
+ShaoY_2019	antibiotics_current_use	nan	211	False	under_n_min_descriptive	True
+ShaoY_2019	sequencing_platform	IlluminaHiSeq	1644	False	equals_full_block	False
+ShaoY_2019	DNA_extraction_kit	MPBio	1644	False	equals_full_block	False
+ShaoY_2019	country	GBR	1644	False	equals_full_block	False
+ShaoY_2019	smoker	nan	1644	False	equals_full_block	False
+AsnicarF_2021	study_condition	control	1098	False	equals_full_block	False
+AsnicarF_2021	age_category	adult	1096	True	RUN: n=1096 dT=-0.104 null=-0.388 p=0.0050 -> discrete	True
+AsnicarF_2021	age_category	schoolage	2	False	below_machinery_min	True
+AsnicarF_2021	gender	female	792	False	under_n_min_descriptive	True
+AsnicarF_2021	gender	male	306	False	under_n_min_descriptive	True
+AsnicarF_2021	non_westernized	no	1098	False	equals_full_block	False
+AsnicarF_2021	antibiotics_current_use	no	1098	False	equals_full_block	False
+AsnicarF_2021	sequencing_platform	IlluminaNovaSeq	1098	False	equals_full_block	False
+AsnicarF_2021	DNA_extraction_kit	PowerSoilPro	1098	False	equals_full_block	False
+AsnicarF_2021	country	GBR	1001	True	RUN: n=1001 dT=-0.300 null=-0.445 p=0.0050 -> discrete	True
+AsnicarF_2021	country	USA	97	False	below_machinery_min	True
+AsnicarF_2021	smoker	nan	1098	False	equals_full_block	False
+HMP_2019_ibdmdb	study_condition	IBD	1201	True	RUN: n=1201 dT=+0.204 null=-0.294 p=0.0050 -> discrete	True
+HMP_2019_ibdmdb	study_condition	control	426	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	age_category	adult	792	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	age_category	schoolage	515	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	age_category	child	250	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	age_category	senior	70	False	below_machinery_min	True
+HMP_2019_ibdmdb	gender	female	823	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	gender	male	804	False	under_n_min_descriptive	True
+HMP_2019_ibdmdb	non_westernized	no	1627	False	equals_full_block	False
+HMP_2019_ibdmdb	antibiotics_current_use	no	1462	True	RUN: n=1462 dT=+0.284 null=-0.208 p=0.0050 -> discrete	True
+HMP_2019_ibdmdb	antibiotics_current_use	yes	165	False	below_machinery_min	True
+HMP_2019_ibdmdb	sequencing_platform	IlluminaHiSeq	1627	False	equals_full_block	False
+HMP_2019_ibdmdb	DNA_extraction_kit	Chemagen	1627	False	equals_full_block	False
+HMP_2019_ibdmdb	country	USA	1627	False	equals_full_block	False
+HMP_2019_ibdmdb	smoker	nan	1627	False	equals_full_block	False
+LifeLinesDeep_2016	study_condition	control	1135	False	equals_full_block	False
+LifeLinesDeep_2016	age_category	adult	1040	True	RUN: n=1040 dT=-0.155 null=-0.439 p=0.0050 -> discrete	True
+LifeLinesDeep_2016	age_category	senior	84	False	below_machinery_min	True
+LifeLinesDeep_2016	age_category	schoolage	11	False	below_machinery_min	True
+LifeLinesDeep_2016	gender	female	661	False	under_n_min_descriptive	True
+LifeLinesDeep_2016	gender	male	474	False	under_n_min_descriptive	True
+LifeLinesDeep_2016	non_westernized	no	1135	False	equals_full_block	False
+LifeLinesDeep_2016	antibiotics_current_use	no	1135	False	equals_full_block	False
+LifeLinesDeep_2016	sequencing_platform	IlluminaHiSeq	1135	False	equals_full_block	False
+LifeLinesDeep_2016	DNA_extraction_kit	Qiagen	1135	False	equals_full_block	False
+LifeLinesDeep_2016	country	NLD	1135	False	equals_full_block	False
+LifeLinesDeep_2016	smoker	nan	1135	False	equals_full_block	False

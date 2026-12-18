@@ -1,0 +1,260 @@
+axis	level	n	runnable	note	stratum_idx	axis_run	level_run	n_run	n_min	gmm_delta	null_mean	null_sd	null_ok	p_tied	diag_delta	dmm_delta	verdict
+ALL	mega_block	19201	True		0	ALL	mega_block	19201.0	1000.0	0.1238349806944548	0.0067453104238105	0.0057204491627936	200.0	0.0049751243781094	5.085674993035313	1.5030846230108794	discrete
+antibiotic_history	I have not taken antibiotics in the past year.	12447	True		1	antibiotic_history	I have not taken antibiotics in the past year.	12447.0	1000.0	0.1063169932994303	0.0028456171099689	0.0051058703800209	200.0	0.0049751243781094	5.015610303784968	1.3529859462053435	discrete
+antibiotic_history	Year	2733	True		2	antibiotic_history	Year	2733.0	1000.0	0.1404411888208518	-0.0101933075516867	0.0059024661781931	200.0	0.0049751243781094	4.924642947426452	1.5882283774531958	discrete
+antibiotic_history	6 months	2283	True		3	antibiotic_history	6 months	2283.0	1000.0	0.1899911950383226	-0.0173318818322007	0.0076444003333539	200.0	0.0049751243781094	5.136087690807267	1.4926067854015257	discrete
+antibiotic_history	Month	729	False	under_n_min_descriptive	4												
+antibiotic_history	Week	442	False	under_n_min_descriptive	5												
+diet_type	Omnivore	15150	True		6	diet_type	Omnivore	15150.0	1000.0	0.1188696770342864	0.0040155984581669	0.0047393717755031	200.0	0.0049751243781094	5.159044394824035	1.479180605153693	discrete
+diet_type	Omnivore but do not eat red meat	1200	True		7	diet_type	Omnivore but do not eat red meat	1200.0	1000.0	0.1054115646085087	-0.0745269144087637	0.0185174600528089	200.0	0.0049751243781094	4.6428252148660905	1.558386313641595	discrete
+diet_type	Vegetarian but eat seafood	1009	True		8	diet_type	Vegetarian but eat seafood	1009.0	1000.0	0.0928679804486348	-0.1050164234412682	0.0216477011859397	200.0	0.0049751243781094	4.887487219934453	1.406593152496473	discrete
+diet_type	Vegetarian	806	False	under_n_min_descriptive	9												
+diet_type	Vegan	450	False	under_n_min_descriptive	10												
+age_cat	50s	3592	True		11	age_cat	50s	3592.0	1000.0	0.103034869235203	-0.0032259796775368	0.0051105127992826	200.0	0.0049751243781094	5.070067444709862	1.4044459170154011	discrete
+age_cat	40s	3529	True		12	age_cat	40s	3529.0	1000.0	0.0995412804470052	-0.0033490601066168	0.0047140068125995	200.0	0.0049751243781094	4.869613664825388	1.3132543450841807	discrete
+age_cat	60s	3465	True		13	age_cat	60s	3465.0	1000.0	0.1368601322883222	-0.0044247625984549	0.0036643963263906	200.0	0.0049751243781094	5.4097770985392994	1.6368994497712357	discrete
+age_cat	30s	3411	True		14	age_cat	30s	3411.0	1000.0	0.1745555106890549	-0.0051338908450786	0.0044695043828482	200.0	0.0049751243781094	4.958885341393678	1.391358884401156	discrete
+age_cat	20s	1844	True		15	age_cat	20s	1844.0	1000.0	0.0897039897801829	-0.0321196473950313	0.0096743305629478	200.0	0.0049751243781094	4.705884854230354	1.554947972984371	discrete
+age_cat	70+	1020	True		16	age_cat	70+	1020.0	1000.0	0.06668123715777	-0.1039864256289151	0.0215260600629378	200.0	0.0049751243781094	5.108918580965999	1.451005016848825	discrete
+age_cat	child	819	False	under_n_min_descriptive	17												
+age_cat	teen	453	False	under_n_min_descriptive	18												
+age_cat	baby	266	False	under_n_min_descriptive	19												
+bmi_cat	Normal	10264	True		20	bmi_cat	Normal	10264.0	1000.0	0.1299437839065521	0.0041374351870005	0.0052687828108121	200.0	0.0049751243781094	5.092849780829488	1.4263798226481574	discrete
+bmi_cat	Overweight	4462	True		21	bmi_cat	Overweight	4462.0	1000.0	0.1439833693380073	0.0007699716448905	0.0073210380999482	200.0	0.0049751243781094	5.164135969464344	1.4935226719880397	discrete
+bmi_cat	Obese	1832	True		22	bmi_cat	Obese	1832.0	1000.0	0.1001104986888502	-0.0354967558151944	0.0103094546316485	200.0	0.0049751243781094	4.970451944716338	1.3761012334904168	discrete
+bmi_cat	Underweight	1525	True		23	bmi_cat	Underweight	1525.0	1000.0	0.2096006437301673	-0.0420449064096923	0.0133432464159936	200.0	0.0049751243781094	5.672719855598477	1.8522812379437408	discrete
+bowel_movement_quality	I tend to have normal formed stool - Type 3 and 4	10585	True		24	bowel_movement_quality	I tend to have normal formed stool - Type 3 and 4	10585.0	1000.0	0.1431225534617683	0.0018044006149095	0.0034229879726942	200.0	0.0049751243781094	4.989861664317341	1.4152560484145198	discrete
+bowel_movement_quality	I tend to have diarrhea (watery stool) - Type 5, 6 and 7	2234	True		25	bowel_movement_quality	I tend to have diarrhea (watery stool) - Type 5, 6 and 7	2234.0	1000.0	0.0986530215564629	-0.0178216613541152	0.0085377581444778	200.0	0.0049751243781094	5.144111790374991	1.5786917032833434	discrete
+bowel_movement_quality	I tend to be constipated (have difficulty passing stool) - Type 1 and 2	1528	True		26	bowel_movement_quality	I tend to be constipated (have difficulty passing stool) - Type 1 and 2	1528.0	1000.0	0.0514203338307575	-0.0506514537393481	0.0140953631825634	200.0	0.0049751243781094	4.315082082749974	1.3593010145337032	discrete
+bowel_movement_quality	I don't know, I do not have a point of reference	353	False	under_n_min_descriptive	27												
+bowel_movement_quality	I tend to have normal formed stool - type 3 and 4	1	False	below_machinery_min	28												
+types_of_plants	11 to 20	5297	True		29	types_of_plants	11 to 20	5297.0	1000.0	0.1222830398248412	0.0006182560244868	0.0050171679562508	200.0	0.0049751243781094	5.430989982043996	1.4958572553747878	discrete
+types_of_plants	6 to 10	3610	True		30	types_of_plants	6 to 10	3610.0	1000.0	0.1956303301076819	-0.0041755442007829	0.0034176186513319	200.0	0.0049751243781094	4.834070674752658	1.320939209321052	discrete
+types_of_plants	21 to 30	2777	True		31	types_of_plants	21 to 30	2777.0	1000.0	0.0929120928383516	-0.0103184247137293	0.004930363544521	200.0	0.0049751243781094	5.095166096791763	1.32726649603833	discrete
+types_of_plants	More than 30	1620	True		32	types_of_plants	More than 30	1620.0	1000.0	0.0983685242924349	-0.0423915834809455	0.0134464010348408	200.0	0.0049751243781094	5.645284111197572	1.32321254767443	discrete
+types_of_plants	Less than 5	1086	True		33	types_of_plants	Less than 5	1086.0	1000.0	0.1255766067358092	-0.0928977771219607	0.019481640784371	200.0	0.0049751243781094	4.865391467592585	1.5501583870901288	discrete
+whole_grain_frequency	Regularly (3-5 times/week)	4029	True		34	whole_grain_frequency	Regularly (3-5 times/week)	4029.0	1000.0	0.1425261060174438	0.0005682064643495	0.0056817484801775	200.0	0.0049751243781094	4.822291641771438	1.5443379872564311	discrete
+whole_grain_frequency	Occasionally (1-2 times/week)	3329	True		35	whole_grain_frequency	Occasionally (1-2 times/week)	3329.0	1000.0	0.0951394494224365	-0.0043676217494809	0.0053245087988945	200.0	0.0049751243781094	4.713424202765059	1.4716683120913028	discrete
+whole_grain_frequency	Rarely (less than once/week)	2961	True		36	whole_grain_frequency	Rarely (less than once/week)	2961.0	1000.0	0.1651715917903733	-0.0087826732029739	0.0050721957424343	200.0	0.0049751243781094	5.189209191569631	1.557970753007092	discrete
+whole_grain_frequency	Daily	2577	True		37	whole_grain_frequency	Daily	2577.0	1000.0	0.1238708386934945	-0.0132515473651135	0.0068080440013692	200.0	0.0049751243781094	5.05296399567326	1.3295084372149977	discrete
+whole_grain_frequency	Never	1737	True		38	whole_grain_frequency	Never	1737.0	1000.0	0.1452135109481992	-0.0383137829358679	0.0105103798237993	200.0	0.0049751243781094	5.126082904309033	1.28727351005755	discrete
+vegetable_frequency	Daily	7750	True		39	vegetable_frequency	Daily	7750.0	1000.0	0.1207742572338999	0.0030963285936923	0.0055906022931807	200.0	0.0049751243781094	5.345587055034923	1.424690017615602	discrete
+vegetable_frequency	Regularly (3-5 times/week)	5084	True		40	vegetable_frequency	Regularly (3-5 times/week)	5084.0	1000.0	0.109850110234817	-0.0008340766381982	0.0037063793363241	200.0	0.0049751243781094	4.683296153745302	1.4323995916797514	discrete
+vegetable_frequency	Occasionally (1-2 times/week)	1360	True		41	vegetable_frequency	Occasionally (1-2 times/week)	1360.0	1000.0	0.1636429291403208	-0.065647336885965	0.0146537419682592	200.0	0.0049751243781094	4.645293981867207	1.3875975172710575	discrete
+vegetable_frequency	Rarely (less than once/week)	404	False	under_n_min_descriptive	42												
+vegetable_frequency	Never	138	False	below_machinery_min	43												
+fruit_frequency	Daily	4656	True		44	fruit_frequency	Daily	4656.0	1000.0	0.0924426036125323	0.0010518801979806	0.0043637394302108	200.0	0.0049751243781094	5.074666461557246	1.3704990150681973	discrete
+fruit_frequency	Regularly (3-5 times/week)	4377	True		45	fruit_frequency	Regularly (3-5 times/week)	4377.0	1000.0	0.108864175832886	-0.000402260231781	0.0048596150811846	200.0	0.0049751243781094	4.982450477045665	1.468308036955972	discrete
+fruit_frequency	Occasionally (1-2 times/week)	3024	True		46	fruit_frequency	Occasionally (1-2 times/week)	3024.0	1000.0	0.1458965041163358	-0.0015289642161182	0.0111678306809499	200.0	0.0049751243781094	5.353985517647385	1.6503211578727484	discrete
+fruit_frequency	Rarely (less than once/week)	1921	True		47	fruit_frequency	Rarely (less than once/week)	1921.0	1000.0	0.2537858193514204	-0.0306475455806271	0.0083736168337267	200.0	0.0049751243781094	4.813361655204186	1.3994933314637368	discrete
+fruit_frequency	Never	767	False	under_n_min_descriptive	48												
+fermented_plant_frequency	Never	5128	True		49	fermented_plant_frequency	Never	5128.0	1000.0	0.1087590653072014	0.0012290404639058	0.0037621920681069	200.0	0.0049751243781094	4.712123721854551	1.473600734501836	discrete
+fermented_plant_frequency	Rarely (less than once/week)	4859	True		50	fermented_plant_frequency	Rarely (less than once/week)	4859.0	1000.0	0.1042869066958367	-0.0016601120195885	0.0028260086321284	200.0	0.0049751243781094	4.948467764821999	1.431357339961436	discrete
+fermented_plant_frequency	Occasionally (1-2 times/week)	2193	True		51	fermented_plant_frequency	Occasionally (1-2 times/week)	2193.0	1000.0	0.1850618161680285	-0.0171764182306766	0.0112300245441176	200.0	0.0049751243781094	5.525927761046105	1.73843317535175	discrete
+fermented_plant_frequency	Regularly (3-5 times/week)	1409	True		52	fermented_plant_frequency	Regularly (3-5 times/week)	1409.0	1000.0	0.0517294845544413	-0.0603145971291688	0.0151440118455278	200.0	0.0049751243781094	4.858849500420957	1.1965558842455382	discrete
+fermented_plant_frequency	Daily	981	False	under_n_min_descriptive	53												
+red_meat_frequency	Occasionally (1-2 times/week)	5251	True		54	red_meat_frequency	Occasionally (1-2 times/week)	5251.0	1000.0	0.1463284799772981	0.0009300334192055	0.0050730843577204	200.0	0.0049751243781094	4.923303875053525	1.4346038591634884	discrete
+red_meat_frequency	Rarely (less than once/week)	3470	True		55	red_meat_frequency	Rarely (less than once/week)	3470.0	1000.0	0.110082380945496	-0.0041166922770276	0.0041379282474935	200.0	0.0049751243781094	4.908155305614376	1.4668589568075017	discrete
+red_meat_frequency	Regularly (3-5 times/week)	3279	True		56	red_meat_frequency	Regularly (3-5 times/week)	3279.0	1000.0	0.1175790451080268	-0.0051332508599067	0.0050509165931357	200.0	0.0049751243781094	5.149908616087212	1.5395177087256766	discrete
+red_meat_frequency	Never	2437	True		57	red_meat_frequency	Never	2437.0	1000.0	0.1320297998354711	-0.0131938368721627	0.0069425936354851	200.0	0.0049751243781094	5.0574134199626455	1.390336112627094	discrete
+red_meat_frequency	Daily	283	False	under_n_min_descriptive	58												
+country_of_birth	United States	11169	True		59	country_of_birth	United States	11169.0	1000.0	0.2129048776093595	0.0045014490536299	0.0052567512525831	200.0	0.0049751243781094	5.284999826146071	1.4879559533556377	discrete
+country_of_birth	United Kingdom	4156	True		60	country_of_birth	United Kingdom	4156.0	1000.0	0.1630485206891385	0.0007291009598538	0.0083826428596614	200.0	0.0049751243781094	5.060042460059942	1.31409825204856	discrete
+country_of_birth	Australia	460	False	under_n_min_descriptive	61												
+country_of_birth	Canada	387	False	under_n_min_descriptive	62												
+country_of_birth	Germany	256	False	under_n_min_descriptive	63												
+country_of_birth	India	194	False	below_machinery_min	64												
+country_of_birth	Ireland	153	False	below_machinery_min	65												
+country_of_birth	France	120	False	below_machinery_min	66												
+country_of_birth	New Zealand	80	False	below_machinery_min	67												
+country_of_birth	Italy	76	False	below_machinery_min	68												
+country_of_birth	Poland	74	False	below_machinery_min	69												
+country_of_birth	Sweden	70	False	below_machinery_min	70												
+country_of_birth	China	70	False	below_machinery_min	71												
+country_of_birth	South Africa	68	False	below_machinery_min	72												
+country_of_birth	Spain	67	False	below_machinery_min	73												
+country_of_birth	Russian Federation	65	False	below_machinery_min	74												
+country_of_birth	Switzerland	62	False	below_machinery_min	75												
+country_of_birth	Belgium	60	False	below_machinery_min	76												
+country_of_birth	Brazil	57	False	below_machinery_min	77												
+country_of_birth	Netherlands	57	False	below_machinery_min	78												
+country_of_birth	Mexico	55	False	below_machinery_min	79												
+country_of_birth	Japan	45	False	below_machinery_min	80												
+country_of_birth	Hong Kong	44	False	below_machinery_min	81												
+country_of_birth	Philippines	43	False	below_machinery_min	82												
+country_of_birth	Korea, Republic of	40	False	below_machinery_min	83												
+country_of_birth	Austria	40	False	below_machinery_min	84												
+country_of_birth	Romania	33	False	below_machinery_min	85												
+country_of_birth	Denmark	28	False	below_machinery_min	86												
+country_of_birth	Afghanistan	28	False	below_machinery_min	87												
+country_of_birth	Norway	27	False	below_machinery_min	88												
+country_of_birth	Iran, Islamic Republic of	26	False	below_machinery_min	89												
+country_of_birth	Czech Republic	24	False	below_machinery_min	90												
+country_of_birth	Israel	23	False	below_machinery_min	91												
+country_of_birth	Taiwan, Province of China	22	False	below_machinery_min	92												
+country_of_birth	Hungary	21	False	below_machinery_min	93												
+country_of_birth	Ukraine	21	False	below_machinery_min	94												
+country_of_birth	Singapore	18	False	below_machinery_min	95												
+country_of_birth	Colombia	17	False	below_machinery_min	96												
+country_of_birth	Puerto Rico	17	False	below_machinery_min	97												
+country_of_birth	Greece	16	False	below_machinery_min	98												
+country_of_birth	Croatia	16	False	below_machinery_min	99												
+country_of_birth	Portugal	16	False	below_machinery_min	100												
+country_of_birth	Thailand	16	False	below_machinery_min	101												
+country_of_birth	Pakistan	16	False	below_machinery_min	102												
+country_of_birth	Bulgaria	16	False	below_machinery_min	103												
+country_of_birth	Finland	16	False	below_machinery_min	104												
+country_of_birth	Argentina	14	False	below_machinery_min	105												
+country_of_birth	Malaysia	14	False	below_machinery_min	106												
+country_of_birth	Zimbabwe	14	False	below_machinery_min	107												
+country_of_birth	Tanzania, United Republic of	14	False	below_machinery_min	108												
+country_of_birth	Viet Nam	13	False	below_machinery_min	109												
+country_of_birth	Slovakia	12	False	below_machinery_min	110												
+country_of_birth	Indonesia	12	False	below_machinery_min	111												
+country_of_birth	Lithuania	11	False	below_machinery_min	112												
+country_of_birth	Turkey	11	False	below_machinery_min	113												
+country_of_birth	Zambia	11	False	below_machinery_min	114												
+country_of_birth	Peru	10	False	below_machinery_min	115												
+country_of_birth	Serbia	9	False	below_machinery_min	116												
+country_of_birth	Nigeria	9	False	below_machinery_min	117												
+country_of_birth	Venezuela	9	False	below_machinery_min	118												
+country_of_birth	Ethiopia	9	False	below_machinery_min	119												
+country_of_birth	Lebanon	8	False	below_machinery_min	120												
+country_of_birth	Sri Lanka	8	False	below_machinery_min	121												
+country_of_birth	Egypt	8	False	below_machinery_min	122												
+country_of_birth	Bangladesh	8	False	below_machinery_min	123												
+country_of_birth	Kenya	8	False	below_machinery_min	124												
+country_of_birth	Cyprus	8	False	below_machinery_min	125												
+country_of_birth	Belarus	7	False	below_machinery_min	126												
+country_of_birth	Jamaica	7	False	below_machinery_min	127												
+country_of_birth	United States Minor Outlying Islands	7	False	below_machinery_min	128												
+country_of_birth	Panama	6	False	below_machinery_min	129												
+country_of_birth	Kuwait	6	False	below_machinery_min	130												
+country_of_birth	Guatemala	6	False	below_machinery_min	131												
+country_of_birth	Cuba	6	False	below_machinery_min	132												
+country_of_birth	Morocco	6	False	below_machinery_min	133												
+country_of_birth	Bosnia and Herzegovina	6	False	below_machinery_min	134												
+country_of_birth	Malta	6	False	below_machinery_min	135												
+country_of_birth	Dominican Republic	5	False	below_machinery_min	136												
+country_of_birth	Azerbaijan	5	False	below_machinery_min	137												
+country_of_birth	Iraq	5	False	below_machinery_min	138												
+country_of_birth	Paraguay	5	False	below_machinery_min	139												
+country_of_birth	Uganda	5	False	below_machinery_min	140												
+country_of_birth	Moldova, Republic of	4	False	below_machinery_min	141												
+country_of_birth	Isle of Man	4	False	below_machinery_min	142												
+country_of_birth	Cambodia	4	False	below_machinery_min	143												
+country_of_birth	Guyana	4	False	below_machinery_min	144												
+country_of_birth	Guernsey	4	False	below_machinery_min	145												
+country_of_birth	Malawi	4	False	below_machinery_min	146												
+country_of_birth	Latvia	4	False	below_machinery_min	147												
+country_of_birth	Saudi Arabia	4	False	below_machinery_min	148												
+country_of_birth	Iceland	4	False	below_machinery_min	149												
+country_of_birth	Chile	4	False	below_machinery_min	150												
+country_of_birth	Libyan Arab Jamahiriya	4	False	below_machinery_min	151												
+country_of_birth	Syrian Arab Republic	3	False	below_machinery_min	152												
+country_of_birth	Costa Rica	3	False	below_machinery_min	153												
+country_of_birth	Sudan	3	False	below_machinery_min	154												
+country_of_birth	Estonia	3	False	below_machinery_min	155												
+country_of_birth	Bermuda	3	False	below_machinery_min	156												
+country_of_birth	Mauritius	3	False	below_machinery_min	157												
+country_of_birth	Albania	3	False	below_machinery_min	158												
+country_of_birth	El Salvador	3	False	below_machinery_min	159												
+country_of_birth	Jersey	2	False	below_machinery_min	160												
+country_of_birth	United Arab Emirates	2	False	below_machinery_min	161												
+country_of_birth	Somalia	2	False	below_machinery_min	162												
+country_of_birth	Bahrain	2	False	below_machinery_min	163												
+country_of_birth	Algeria	2	False	below_machinery_min	164												
+country_of_birth	Ecuador	2	False	below_machinery_min	165												
+country_of_birth	Jordan	2	False	below_machinery_min	166												
+country_of_birth	Virgin Islands, U.S.	2	False	below_machinery_min	167												
+country_of_birth	Cote D'ivoire	1	False	below_machinery_min	168												
+country_of_birth	Luxembourg	1	False	below_machinery_min	169												
+country_of_birth	Dominica	1	False	below_machinery_min	170												
+country_of_birth	Kazakhstan	1	False	below_machinery_min	171												
+country_of_birth	American Samoa	1	False	below_machinery_min	172												
+country_of_birth	Angola	1	False	below_machinery_min	173												
+country_of_birth	Guam	1	False	below_machinery_min	174												
+country_of_birth	Georgia	1	False	below_machinery_min	175												
+country_of_birth	Reunion	1	False	below_machinery_min	176												
+country_of_birth	Yemen	1	False	below_machinery_min	177												
+country_of_birth	Armenia	1	False	below_machinery_min	178												
+country_of_birth	Macedonia, The Former Yugoslav Republic of	1	False	below_machinery_min	179												
+country_of_birth	Seychelles	1	False	below_machinery_min	180												
+country_of_birth	Trinidad and Tobago	1	False	below_machinery_min	181												
+country_of_birth	Gibraltar	1	False	below_machinery_min	182												
+country_of_birth	Palestinian Territory, Occupied	1	False	below_machinery_min	183												
+country_of_birth	Saint Lucia	1	False	below_machinery_min	184												
+country_of_birth	Fiji	1	False	below_machinery_min	185												
+country_of_birth	Botswana	1	False	below_machinery_min	186												
+country_of_birth	Uruguay	1	False	below_machinery_min	187												
+country_of_birth	Tunisia	1	False	below_machinery_min	188												
+country_residence	United States	6006	True		189	country_residence	United States	6006.0	1000.0	0.1839524228292593	-0.0002902904085658	0.0034642088921758	200.0	0.0049751243781094	5.18274701254172	1.5805028703852253	discrete
+country_residence	United Kingdom	3537	True		190	country_residence	United Kingdom	3537.0	1000.0	0.1169951466217728	-0.0046614953975346	0.0046326748749342	200.0	0.0049751243781094	5.494171415529227	1.183183984613566	discrete
+country_residence	Australia	229	False	under_n_min_descriptive	191												
+country_residence	Canada	147	False	below_machinery_min	192												
+country_residence	Switzerland	73	False	below_machinery_min	193												
+country_residence	Germany	71	False	below_machinery_min	194												
+country_residence	Ireland	66	False	below_machinery_min	195												
+country_residence	France	49	False	below_machinery_min	196												
+country_residence	Sweden	44	False	below_machinery_min	197												
+country_residence	Belgium	35	False	below_machinery_min	198												
+country_residence	Italy	26	False	below_machinery_min	199												
+country_residence	India	26	False	below_machinery_min	200												
+country_residence	Netherlands	25	False	below_machinery_min	201												
+country_residence	Spain	23	False	below_machinery_min	202												
+country_residence	New Zealand	19	False	below_machinery_min	203												
+country_residence	Japan	19	False	below_machinery_min	204												
+country_residence	Austria	18	False	below_machinery_min	205												
+country_residence	Norway	14	False	below_machinery_min	206												
+country_residence	China	14	False	below_machinery_min	207												
+country_residence	Morocco	13	False	below_machinery_min	208												
+country_residence	Philippines	12	False	below_machinery_min	209												
+country_residence	Singapore	11	False	below_machinery_min	210												
+country_residence	Denmark	10	False	below_machinery_min	211												
+country_residence	Hong Kong	9	False	below_machinery_min	212												
+country_residence	Brazil	8	False	below_machinery_min	213												
+country_residence	Guernsey	8	False	below_machinery_min	214												
+country_residence	Czech Republic	7	False	below_machinery_min	215												
+country_residence	Isle of Man	6	False	below_machinery_min	216												
+country_residence	United Arab Emirates	6	False	below_machinery_min	217												
+country_residence	Serbia	5	False	below_machinery_min	218												
+country_residence	Slovakia	5	False	below_machinery_min	219												
+country_residence	Poland	5	False	below_machinery_min	220												
+country_residence	Korea, Republic of	5	False	below_machinery_min	221												
+country_residence	Finland	5	False	below_machinery_min	222												
+country_residence	Portugal	5	False	below_machinery_min	223												
+country_residence	Jersey	5	False	below_machinery_min	224												
+country_residence	Mexico	5	False	below_machinery_min	225												
+country_residence	Croatia	5	False	below_machinery_min	226												
+country_residence	Israel	3	False	below_machinery_min	227												
+country_residence	Greece	3	False	below_machinery_min	228												
+country_residence	Argentina	3	False	below_machinery_min	229												
+country_residence	Thailand	2	False	below_machinery_min	230												
+country_residence	Tanzania, United Republic of	2	False	below_machinery_min	231												
+country_residence	Turkey	2	False	below_machinery_min	232												
+country_residence	Romania	2	False	below_machinery_min	233												
+country_residence	Saudi Arabia	2	False	below_machinery_min	234												
+country_residence	Colombia	2	False	below_machinery_min	235												
+country_residence	United States Minor Outlying Islands	1	False	below_machinery_min	236												
+country_residence	Bahamas	1	False	below_machinery_min	237												
+country_residence	Iceland	1	False	below_machinery_min	238												
+country_residence	Malta	1	False	below_machinery_min	239												
+country_residence	Georgia	1	False	below_machinery_min	240												
+country_residence	Bulgaria	1	False	below_machinery_min	241												
+country_residence	Sri Lanka	1	False	below_machinery_min	242												
+country_residence	Trinidad and Tobago	1	False	below_machinery_min	243												
+country_residence	Peru	1	False	below_machinery_min	244												
+country_residence	Puerto Rico	1	False	below_machinery_min	245												
+country_residence	Paraguay	1	False	below_machinery_min	246												
+country_residence	Estonia	1	False	below_machinery_min	247												
+country_residence	Uruguay	1	False	below_machinery_min	248												
+country_residence	Cyprus	1	False	below_machinery_min	249												
+country_residence	Sudan	1	False	below_machinery_min	250												
+country_residence	Indonesia	1	False	below_machinery_min	251												
+era_year	2013	2274	True		252	era_year	2013	2274.0	1000.0	0.2430690764007201	-0.0178840616464887	0.0078110643403535	200.0	0.0049751243781094	5.721460120401127	1.334993340280991	discrete
+era_year	2014	2111	True		253	era_year	2014	2111.0	1000.0	0.1102946708772733	-0.0182127749222565	0.009861367173674	200.0	0.0049751243781094	4.581263569797017	1.3938760330685829	discrete
+era_year	2015	3397	True		254	era_year	2015	3397.0	1000.0	0.0705019043097178	-0.0010203089309765	0.0069003368174078	200.0	0.0049751243781094	4.742872601313495	1.4013389213308178	discrete
+era_year	2016	4678	True		255	era_year	2016	4678.0	1000.0	0.2985082353291859	0.0057427462427731	0.0057848140439088	200.0	0.0049751243781094	5.294666724301599	1.8001920617827536	discrete
+era_year	2017	4446	True		256	era_year	2017	4446.0	1000.0	0.187434341802498	-0.0004764374086579	0.0054723359809594	200.0	0.0049751243781094	5.467041324272816	1.4887985066730651	discrete
+era_year	2018	2056	True		257	era_year	2018	2056.0	1000.0	0.1248729850192032	-0.0276032355869033	0.0072198282658651	200.0	0.0049751243781094	5.418604657419559	1.3600970308114415	discrete
+era_year	out_of_range_or_missing	239	False	under_n_min_descriptive	258												

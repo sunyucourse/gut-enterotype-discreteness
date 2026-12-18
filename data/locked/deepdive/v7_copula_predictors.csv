@@ -1,0 +1,8 @@
+predictor,spearman_r,p,n_evaluable,n_locked_total,coding,note
+n,-0.008255159474671672,0.9596797789205158,40,40,primary,
+sparsity,0.006191369606003753,0.9697544253255672,40,40,primary,
+skew_mean,0.08911819887429645,0.5844816166436049,40,40,primary,
+richness_var,0.251031894934334,0.118180202921099,40,40,primary,
+biobank_shotgun,-0.06221154286302517,0.7029409686611476,40,40,primary,
+birth_long,0.2595031889675427,0.16610760524787427,30,40,primary,"three-state: 10 HMC studies not evaluable (no D0 BioProject rows); NaN kept, not zero"
+birth_long,0.29833776241844084,0.10930166889442654,30,40,developmental_sensitivity,"three-state: 10 HMC studies not evaluable (no D0 BioProject rows); NaN kept, not zero"

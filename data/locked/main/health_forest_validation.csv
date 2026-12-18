@@ -1,0 +1,5 @@
+test,n_case,n_ctrl,case_minor%,ctrl_minor%,OR,CI_lo,CI_hi,p,direction_concordant
+QinJ_2012: T2D vs ctrl,170,174,47.1,41.4,1.26,0.82,1.93,0.2891878321312007,True
+KarlssonFH_2013: T2D vs ctrl,53,43,41.5,25.6,2.06,0.86,4.96,0.1049240329647531,True
+KarlssonFH_2013: IGT vs ctrl,49,43,34.7,25.6,1.55,0.63,3.81,0.3446935136207492,True
+NielsenHB_2014: IBD vs ctrl,82,236,14.6,12.3,1.22,0.59,2.53,0.5854556703898912,True

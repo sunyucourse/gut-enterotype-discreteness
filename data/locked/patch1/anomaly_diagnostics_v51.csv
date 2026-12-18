@@ -1,0 +1,13 @@
+section,block,arm,metric,value,delta,null_mean,null_sd,null_reps,p,note
+ng_clean,PRJNA706727|NG,clean_n1334,oof_delta_vs_200_lw_nulls,,0.1275314003487775,-0.1335840563242118,0.0239900583100173,200,0.0049751243781094,333 placeholder spike samples (score<-100) removed; locked full-block delta +1.543
+shaoy_cond,ShaoY_2019,full_n1644,cond_tied_cov_K2_fullfit,8.331e+07,,,,0,,n=1644 d=174 n/d=9.45 min_eig=1e-06 max_eig=83.3
+shaoy_cond,ShaoY_2019,dedup_n753,cond_tied_cov_K2_fullfit,7.134e+07,,,,0,,n=753 d=174 n/d=4.33 min_eig=1e-06 max_eig=71.3
+shaoy_reg,ShaoY_2019,full_n1644,oof_delta_vs_50_reg_nulls_lam0.001,,0.4618590875839991,-0.2085146223022252,0.0354021671700903,50,0.0196078431372549,reg_evaluated_nulls
+shaoy_reg,ShaoY_2019,full_n1644,oof_delta_vs_50_reg_nulls_lam0.01,,0.4607267451934714,-0.1818190984118887,0.0313892062886325,50,0.0196078431372549,reg_evaluated_nulls
+shaoy_reg,ShaoY_2019,dedup_n753,oof_delta_vs_50_reg_nulls_lam0.001,,-2.671173916625446,-0.5351624446843934,0.0741321904314227,50,1.0,reg_evaluated_nulls
+shaoy_reg,ShaoY_2019,dedup_n753,oof_delta_vs_50_reg_nulls_lam0.01,,-2.231861935688236,-0.5108117788040843,0.0788294246183875,50,1.0,reg_evaluated_nulls
+shaoy_composition,ShaoY_2019,full_n1644,subject_type_composition,newborn_share=0.894,,,,0,,"n=1644; age_category {'newborn': 1470, 'adult': 174}; infant_age median 7.0 among newborn; days_from_first median 3.0"
+shaoy_composition,ShaoY_2019,dedup_n753,subject_type_composition,newborn_share=0.769,,,,0,,"n=753; age_category {'newborn': 579, 'adult': 174}; infant_age median 7.0 among newborn; days_from_first median 0.0"
+negdelta_reg,AsnicarF_2021,ridge_lam0.01,oof_delta_vs_50_reg_nulls,,-0.1631957004531198,-0.3542314747558369,0.0510452881635009,50,0.0196078431372549,"locked (unregularized): delta -0.198, null mean -0.396, p=0.005; sign_change=False"
+negdelta_reg,LifeLinesDeep_2016,ridge_lam0.01,oof_delta_vs_50_reg_nulls,,-0.1638695455793382,-0.3799125828022576,0.0396569041324426,50,0.0196078431372549,"locked (unregularized): delta -0.172, null mean -0.396, p=0.005; sign_change=False"
+negdelta_reg,PRJEB11419|GB,ridge_lam0.01,oof_delta_vs_50_reg_nulls,,-0.063015993438122,-0.1502081094613331,0.0265331974096242,50,0.0196078431372549,"locked (unregularized): delta -0.079, null mean -0.156, p=0.005; sign_change=False"

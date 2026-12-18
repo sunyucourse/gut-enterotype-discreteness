@@ -1,0 +1,2 @@
+stratum_idx,axis,level,n,n_min,gmm_delta,null_mean,null_sd,null_ok,p_tied,diag_delta,dmm_delta,verdict
+0,ALL,mega_block,19201,1000,0.12383498069445485,0.006745310423810531,0.0057204491627936924,200,0.004975124378109453,5.085674993035313,1.5030846230108794,discrete

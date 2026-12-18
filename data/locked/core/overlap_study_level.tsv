@@ -1,0 +1,10 @@
+base_a	base_b	shared_runs	shared_studies	studies_a	studies_b
+hmc	hmc	168464	482	482	482
+hmc	d0x1	35447	119	482	1317
+hmc	cmd	0	0	482	79
+d0x1	hmc	35447	119	1317	482
+d0x1	d0x1	243067	1317	1317	1317
+d0x1	cmd	21799	0	1317	79
+cmd	hmc	0	0	79	482
+cmd	d0x1	21799	0	79	1317
+cmd	cmd	36224	79	79	79

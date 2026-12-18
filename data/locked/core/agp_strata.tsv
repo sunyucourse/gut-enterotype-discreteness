@@ -1,0 +1,260 @@
+axis	level	n	runnable	note
+ALL	mega_block	19201	True	
+antibiotic_history	I have not taken antibiotics in the past year.	12447	True	
+antibiotic_history	Year	2733	True	
+antibiotic_history	6 months	2283	True	
+antibiotic_history	Month	729	False	under_n_min_descriptive
+antibiotic_history	Week	442	False	under_n_min_descriptive
+diet_type	Omnivore	15150	True	
+diet_type	Omnivore but do not eat red meat	1200	True	
+diet_type	Vegetarian but eat seafood	1009	True	
+diet_type	Vegetarian	806	False	under_n_min_descriptive
+diet_type	Vegan	450	False	under_n_min_descriptive
+age_cat	50s	3592	True	
+age_cat	40s	3529	True	
+age_cat	60s	3465	True	
+age_cat	30s	3411	True	
+age_cat	20s	1844	True	
+age_cat	70+	1020	True	
+age_cat	child	819	False	under_n_min_descriptive
+age_cat	teen	453	False	under_n_min_descriptive
+age_cat	baby	266	False	under_n_min_descriptive
+bmi_cat	Normal	10264	True	
+bmi_cat	Overweight	4462	True	
+bmi_cat	Obese	1832	True	
+bmi_cat	Underweight	1525	True	
+bowel_movement_quality	I tend to have normal formed stool - Type 3 and 4	10585	True	
+bowel_movement_quality	I tend to have diarrhea (watery stool) - Type 5, 6 and 7	2234	True	
+bowel_movement_quality	I tend to be constipated (have difficulty passing stool) - Type 1 and 2	1528	True	
+bowel_movement_quality	I don't know, I do not have a point of reference	353	False	under_n_min_descriptive
+bowel_movement_quality	I tend to have normal formed stool - type 3 and 4	1	False	below_machinery_min
+types_of_plants	11 to 20	5297	True	
+types_of_plants	6 to 10	3610	True	
+types_of_plants	21 to 30	2777	True	
+types_of_plants	More than 30	1620	True	
+types_of_plants	Less than 5	1086	True	
+whole_grain_frequency	Regularly (3-5 times/week)	4029	True	
+whole_grain_frequency	Occasionally (1-2 times/week)	3329	True	
+whole_grain_frequency	Rarely (less than once/week)	2961	True	
+whole_grain_frequency	Daily	2577	True	
+whole_grain_frequency	Never	1737	True	
+vegetable_frequency	Daily	7750	True	
+vegetable_frequency	Regularly (3-5 times/week)	5084	True	
+vegetable_frequency	Occasionally (1-2 times/week)	1360	True	
+vegetable_frequency	Rarely (less than once/week)	404	False	under_n_min_descriptive
+vegetable_frequency	Never	138	False	below_machinery_min
+fruit_frequency	Daily	4656	True	
+fruit_frequency	Regularly (3-5 times/week)	4377	True	
+fruit_frequency	Occasionally (1-2 times/week)	3024	True	
+fruit_frequency	Rarely (less than once/week)	1921	True	
+fruit_frequency	Never	767	False	under_n_min_descriptive
+fermented_plant_frequency	Never	5128	True	
+fermented_plant_frequency	Rarely (less than once/week)	4859	True	
+fermented_plant_frequency	Occasionally (1-2 times/week)	2193	True	
+fermented_plant_frequency	Regularly (3-5 times/week)	1409	True	
+fermented_plant_frequency	Daily	981	False	under_n_min_descriptive
+red_meat_frequency	Occasionally (1-2 times/week)	5251	True	
+red_meat_frequency	Rarely (less than once/week)	3470	True	
+red_meat_frequency	Regularly (3-5 times/week)	3279	True	
+red_meat_frequency	Never	2437	True	
+red_meat_frequency	Daily	283	False	under_n_min_descriptive
+country_of_birth	United States	11169	True	
+country_of_birth	United Kingdom	4156	True	
+country_of_birth	Australia	460	False	under_n_min_descriptive
+country_of_birth	Canada	387	False	under_n_min_descriptive
+country_of_birth	Germany	256	False	under_n_min_descriptive
+country_of_birth	India	194	False	below_machinery_min
+country_of_birth	Ireland	153	False	below_machinery_min
+country_of_birth	France	120	False	below_machinery_min
+country_of_birth	New Zealand	80	False	below_machinery_min
+country_of_birth	Italy	76	False	below_machinery_min
+country_of_birth	Poland	74	False	below_machinery_min
+country_of_birth	Sweden	70	False	below_machinery_min
+country_of_birth	China	70	False	below_machinery_min
+country_of_birth	South Africa	68	False	below_machinery_min
+country_of_birth	Spain	67	False	below_machinery_min
+country_of_birth	Russian Federation	65	False	below_machinery_min
+country_of_birth	Switzerland	62	False	below_machinery_min
+country_of_birth	Belgium	60	False	below_machinery_min
+country_of_birth	Brazil	57	False	below_machinery_min
+country_of_birth	Netherlands	57	False	below_machinery_min
+country_of_birth	Mexico	55	False	below_machinery_min
+country_of_birth	Japan	45	False	below_machinery_min
+country_of_birth	Hong Kong	44	False	below_machinery_min
+country_of_birth	Philippines	43	False	below_machinery_min
+country_of_birth	Korea, Republic of	40	False	below_machinery_min
+country_of_birth	Austria	40	False	below_machinery_min
+country_of_birth	Romania	33	False	below_machinery_min
+country_of_birth	Denmark	28	False	below_machinery_min
+country_of_birth	Afghanistan	28	False	below_machinery_min
+country_of_birth	Norway	27	False	below_machinery_min
+country_of_birth	Iran, Islamic Republic of	26	False	below_machinery_min
+country_of_birth	Czech Republic	24	False	below_machinery_min
+country_of_birth	Israel	23	False	below_machinery_min
+country_of_birth	Taiwan, Province of China	22	False	below_machinery_min
+country_of_birth	Hungary	21	False	below_machinery_min
+country_of_birth	Ukraine	21	False	below_machinery_min
+country_of_birth	Singapore	18	False	below_machinery_min
+country_of_birth	Colombia	17	False	below_machinery_min
+country_of_birth	Puerto Rico	17	False	below_machinery_min
+country_of_birth	Greece	16	False	below_machinery_min
+country_of_birth	Croatia	16	False	below_machinery_min
+country_of_birth	Portugal	16	False	below_machinery_min
+country_of_birth	Thailand	16	False	below_machinery_min
+country_of_birth	Pakistan	16	False	below_machinery_min
+country_of_birth	Bulgaria	16	False	below_machinery_min
+country_of_birth	Finland	16	False	below_machinery_min
+country_of_birth	Argentina	14	False	below_machinery_min
+country_of_birth	Malaysia	14	False	below_machinery_min
+country_of_birth	Zimbabwe	14	False	below_machinery_min
+country_of_birth	Tanzania, United Republic of	14	False	below_machinery_min
+country_of_birth	Viet Nam	13	False	below_machinery_min
+country_of_birth	Slovakia	12	False	below_machinery_min
+country_of_birth	Indonesia	12	False	below_machinery_min
+country_of_birth	Lithuania	11	False	below_machinery_min
+country_of_birth	Turkey	11	False	below_machinery_min
+country_of_birth	Zambia	11	False	below_machinery_min
+country_of_birth	Peru	10	False	below_machinery_min
+country_of_birth	Serbia	9	False	below_machinery_min
+country_of_birth	Nigeria	9	False	below_machinery_min
+country_of_birth	Venezuela	9	False	below_machinery_min
+country_of_birth	Ethiopia	9	False	below_machinery_min
+country_of_birth	Lebanon	8	False	below_machinery_min
+country_of_birth	Sri Lanka	8	False	below_machinery_min
+country_of_birth	Egypt	8	False	below_machinery_min
+country_of_birth	Bangladesh	8	False	below_machinery_min
+country_of_birth	Kenya	8	False	below_machinery_min
+country_of_birth	Cyprus	8	False	below_machinery_min
+country_of_birth	Belarus	7	False	below_machinery_min
+country_of_birth	Jamaica	7	False	below_machinery_min
+country_of_birth	United States Minor Outlying Islands	7	False	below_machinery_min
+country_of_birth	Panama	6	False	below_machinery_min
+country_of_birth	Kuwait	6	False	below_machinery_min
+country_of_birth	Guatemala	6	False	below_machinery_min
+country_of_birth	Cuba	6	False	below_machinery_min
+country_of_birth	Morocco	6	False	below_machinery_min
+country_of_birth	Bosnia and Herzegovina	6	False	below_machinery_min
+country_of_birth	Malta	6	False	below_machinery_min
+country_of_birth	Dominican Republic	5	False	below_machinery_min
+country_of_birth	Azerbaijan	5	False	below_machinery_min
+country_of_birth	Iraq	5	False	below_machinery_min
+country_of_birth	Paraguay	5	False	below_machinery_min
+country_of_birth	Uganda	5	False	below_machinery_min
+country_of_birth	Moldova, Republic of	4	False	below_machinery_min
+country_of_birth	Isle of Man	4	False	below_machinery_min
+country_of_birth	Cambodia	4	False	below_machinery_min
+country_of_birth	Guyana	4	False	below_machinery_min
+country_of_birth	Guernsey	4	False	below_machinery_min
+country_of_birth	Malawi	4	False	below_machinery_min
+country_of_birth	Latvia	4	False	below_machinery_min
+country_of_birth	Saudi Arabia	4	False	below_machinery_min
+country_of_birth	Iceland	4	False	below_machinery_min
+country_of_birth	Chile	4	False	below_machinery_min
+country_of_birth	Libyan Arab Jamahiriya	4	False	below_machinery_min
+country_of_birth	Syrian Arab Republic	3	False	below_machinery_min
+country_of_birth	Costa Rica	3	False	below_machinery_min
+country_of_birth	Sudan	3	False	below_machinery_min
+country_of_birth	Estonia	3	False	below_machinery_min
+country_of_birth	Bermuda	3	False	below_machinery_min
+country_of_birth	Mauritius	3	False	below_machinery_min
+country_of_birth	Albania	3	False	below_machinery_min
+country_of_birth	El Salvador	3	False	below_machinery_min
+country_of_birth	Jersey	2	False	below_machinery_min
+country_of_birth	United Arab Emirates	2	False	below_machinery_min
+country_of_birth	Somalia	2	False	below_machinery_min
+country_of_birth	Bahrain	2	False	below_machinery_min
+country_of_birth	Algeria	2	False	below_machinery_min
+country_of_birth	Ecuador	2	False	below_machinery_min
+country_of_birth	Jordan	2	False	below_machinery_min
+country_of_birth	Virgin Islands, U.S.	2	False	below_machinery_min
+country_of_birth	Cote D'ivoire	1	False	below_machinery_min
+country_of_birth	Luxembourg	1	False	below_machinery_min
+country_of_birth	Dominica	1	False	below_machinery_min
+country_of_birth	Kazakhstan	1	False	below_machinery_min
+country_of_birth	American Samoa	1	False	below_machinery_min
+country_of_birth	Angola	1	False	below_machinery_min
+country_of_birth	Guam	1	False	below_machinery_min
+country_of_birth	Georgia	1	False	below_machinery_min
+country_of_birth	Reunion	1	False	below_machinery_min
+country_of_birth	Yemen	1	False	below_machinery_min
+country_of_birth	Armenia	1	False	below_machinery_min
+country_of_birth	Macedonia, The Former Yugoslav Republic of	1	False	below_machinery_min
+country_of_birth	Seychelles	1	False	below_machinery_min
+country_of_birth	Trinidad and Tobago	1	False	below_machinery_min
+country_of_birth	Gibraltar	1	False	below_machinery_min
+country_of_birth	Palestinian Territory, Occupied	1	False	below_machinery_min
+country_of_birth	Saint Lucia	1	False	below_machinery_min
+country_of_birth	Fiji	1	False	below_machinery_min
+country_of_birth	Botswana	1	False	below_machinery_min
+country_of_birth	Uruguay	1	False	below_machinery_min
+country_of_birth	Tunisia	1	False	below_machinery_min
+country_residence	United States	6006	True	
+country_residence	United Kingdom	3537	True	
+country_residence	Australia	229	False	under_n_min_descriptive
+country_residence	Canada	147	False	below_machinery_min
+country_residence	Switzerland	73	False	below_machinery_min
+country_residence	Germany	71	False	below_machinery_min
+country_residence	Ireland	66	False	below_machinery_min
+country_residence	France	49	False	below_machinery_min
+country_residence	Sweden	44	False	below_machinery_min
+country_residence	Belgium	35	False	below_machinery_min
+country_residence	Italy	26	False	below_machinery_min
+country_residence	India	26	False	below_machinery_min
+country_residence	Netherlands	25	False	below_machinery_min
+country_residence	Spain	23	False	below_machinery_min
+country_residence	New Zealand	19	False	below_machinery_min
+country_residence	Japan	19	False	below_machinery_min
+country_residence	Austria	18	False	below_machinery_min
+country_residence	Norway	14	False	below_machinery_min
+country_residence	China	14	False	below_machinery_min
+country_residence	Morocco	13	False	below_machinery_min
+country_residence	Philippines	12	False	below_machinery_min
+country_residence	Singapore	11	False	below_machinery_min
+country_residence	Denmark	10	False	below_machinery_min
+country_residence	Hong Kong	9	False	below_machinery_min
+country_residence	Brazil	8	False	below_machinery_min
+country_residence	Guernsey	8	False	below_machinery_min
+country_residence	Czech Republic	7	False	below_machinery_min
+country_residence	Isle of Man	6	False	below_machinery_min
+country_residence	United Arab Emirates	6	False	below_machinery_min
+country_residence	Serbia	5	False	below_machinery_min
+country_residence	Slovakia	5	False	below_machinery_min
+country_residence	Poland	5	False	below_machinery_min
+country_residence	Korea, Republic of	5	False	below_machinery_min
+country_residence	Finland	5	False	below_machinery_min
+country_residence	Portugal	5	False	below_machinery_min
+country_residence	Jersey	5	False	below_machinery_min
+country_residence	Mexico	5	False	below_machinery_min
+country_residence	Croatia	5	False	below_machinery_min
+country_residence	Israel	3	False	below_machinery_min
+country_residence	Greece	3	False	below_machinery_min
+country_residence	Argentina	3	False	below_machinery_min
+country_residence	Thailand	2	False	below_machinery_min
+country_residence	Tanzania, United Republic of	2	False	below_machinery_min
+country_residence	Turkey	2	False	below_machinery_min
+country_residence	Romania	2	False	below_machinery_min
+country_residence	Saudi Arabia	2	False	below_machinery_min
+country_residence	Colombia	2	False	below_machinery_min
+country_residence	United States Minor Outlying Islands	1	False	below_machinery_min
+country_residence	Bahamas	1	False	below_machinery_min
+country_residence	Iceland	1	False	below_machinery_min
+country_residence	Malta	1	False	below_machinery_min
+country_residence	Georgia	1	False	below_machinery_min
+country_residence	Bulgaria	1	False	below_machinery_min
+country_residence	Sri Lanka	1	False	below_machinery_min
+country_residence	Trinidad and Tobago	1	False	below_machinery_min
+country_residence	Peru	1	False	below_machinery_min
+country_residence	Puerto Rico	1	False	below_machinery_min
+country_residence	Paraguay	1	False	below_machinery_min
+country_residence	Estonia	1	False	below_machinery_min
+country_residence	Uruguay	1	False	below_machinery_min
+country_residence	Cyprus	1	False	below_machinery_min
+country_residence	Sudan	1	False	below_machinery_min
+country_residence	Indonesia	1	False	below_machinery_min
+era_year	2013	2274	True	
+era_year	2014	2111	True	
+era_year	2015	3397	True	
+era_year	2016	4678	True	
+era_year	2017	4446	True	
+era_year	2018	2056	True	
+era_year	out_of_range_or_missing	239	False	under_n_min_descriptive

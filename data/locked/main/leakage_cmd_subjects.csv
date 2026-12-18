@@ -1,0 +1,6 @@
+base,block,n_samples,n_subjects_meta,map_rate,n_subjects_in_block,ratio
+cmd,MetaCardis_2020_a,1831,1831,1.0,1831,1.0
+cmd,ShaoY_2019,1644,753,1.0,753,2.183266932270916
+cmd,HMP_2019_ibdmdb,1627,130,1.0,130,12.515384615384615
+cmd,LifeLinesDeep_2016,1135,1135,1.0,1135,1.0
+cmd,AsnicarF_2021,1098,1098,1.0,1098,1.0

@@ -1,0 +1,160 @@
+section,base,K,feature,taxon,value,value2,value3,n_blocks,note
+median_assoc,all40,2,richness,,0.37562446195374605,0.37723803426634667,0.5589717436658594,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,2,shannon,,0.20209118223066,0.20327859689229705,0.4445040449173461,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,2,bact2,,0.15325863401893514,0.1119074926998207,0.34071848242037944,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,2,pb_ratio,,0.035036984209999344,0.033619957524607696,0.19555790005470114,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,2,butyrate_et3,,0.1426579725848695,0.1120213285094874,0.34231629138019515,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,3,richness,,0.5830202223018044,0.5172292379866925,0.6539323413146924,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,3,shannon,,0.3152088790676014,0.29804788357023065,0.5138908321808251,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,3,bact2,,0.2766699147632973,0.2684773846983882,0.4098395723511925,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,3,pb_ratio,,0.07987381954698275,0.08707374568142826,0.27375477687952077,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,3,butyrate_et3,,0.21038013181536336,0.21225565504943594,0.39950207361236245,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,4,richness,,0.6204075627206886,0.5573409490915162,0.6117859721895771,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,4,shannon,,0.36171130276257657,0.35606433363768086,0.553588334251372,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,4,bact2,,0.2601930473416726,0.2373950148276062,0.4251287771031428,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,4,pb_ratio,,0.09524739483834316,0.1047094428262633,0.3041765324423999,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+median_assoc,all40,4,butyrate_et3,,0.29521378472650645,0.23794261818613835,0.41218348351954603,40,median eta2 / kw_R2 / max_axis_absr across 40 arms
+crosscohort_component_present,hmc,3,richness,,0.8571428571428571,30.0,,35,fraction of hmc blocks with >=1 component annotated richness (|r|>=0.2)
+crosscohort_component_present,hmc,3,shannon,,0.2571428571428571,9.0,,35,fraction of hmc blocks with >=1 component annotated shannon (|r|>=0.2)
+crosscohort_component_present,hmc,3,bact2,,0.3142857142857143,11.0,,35,fraction of hmc blocks with >=1 component annotated bact2 (|r|>=0.2)
+crosscohort_component_present,hmc,3,pb_ratio,,0.11428571428571428,4.0,,35,fraction of hmc blocks with >=1 component annotated pb_ratio (|r|>=0.2)
+crosscohort_component_present,hmc,3,butyrate_et3,,0.2857142857142857,10.0,,35,fraction of hmc blocks with >=1 component annotated butyrate_et3 (|r|>=0.2)
+crosscohort_component_present,hmc,3,undecidable_any,,0.14285714285714285,5.0,,35,blocks with >=1 component below annotation threshold
+crosscohort_component_present,hmc,4,richness,,0.9142857142857143,32.0,,35,fraction of hmc blocks with >=1 component annotated richness (|r|>=0.2)
+crosscohort_component_present,hmc,4,shannon,,0.37142857142857144,13.0,,35,fraction of hmc blocks with >=1 component annotated shannon (|r|>=0.2)
+crosscohort_component_present,hmc,4,bact2,,0.42857142857142855,15.0,,35,fraction of hmc blocks with >=1 component annotated bact2 (|r|>=0.2)
+crosscohort_component_present,hmc,4,pb_ratio,,0.14285714285714285,5.0,,35,fraction of hmc blocks with >=1 component annotated pb_ratio (|r|>=0.2)
+crosscohort_component_present,hmc,4,butyrate_et3,,0.42857142857142855,15.0,,35,fraction of hmc blocks with >=1 component annotated butyrate_et3 (|r|>=0.2)
+crosscohort_component_present,hmc,4,undecidable_any,,0.34285714285714286,12.0,,35,blocks with >=1 component below annotation threshold
+crosscohort_component_present,cmd,3,richness,,0.4,2.0,,5,fraction of cmd blocks with >=1 component annotated richness (|r|>=0.2)
+crosscohort_component_present,cmd,3,shannon,,0.0,0.0,,5,fraction of cmd blocks with >=1 component annotated shannon (|r|>=0.2)
+crosscohort_component_present,cmd,3,bact2,,1.0,5.0,,5,fraction of cmd blocks with >=1 component annotated bact2 (|r|>=0.2)
+crosscohort_component_present,cmd,3,pb_ratio,,0.6,3.0,,5,fraction of cmd blocks with >=1 component annotated pb_ratio (|r|>=0.2)
+crosscohort_component_present,cmd,3,butyrate_et3,,0.2,1.0,,5,fraction of cmd blocks with >=1 component annotated butyrate_et3 (|r|>=0.2)
+crosscohort_component_present,cmd,3,undecidable_any,,0.0,0.0,,5,blocks with >=1 component below annotation threshold
+crosscohort_component_present,cmd,4,richness,,0.6,3.0,,5,fraction of cmd blocks with >=1 component annotated richness (|r|>=0.2)
+crosscohort_component_present,cmd,4,shannon,,0.0,0.0,,5,fraction of cmd blocks with >=1 component annotated shannon (|r|>=0.2)
+crosscohort_component_present,cmd,4,bact2,,0.8,4.0,,5,fraction of cmd blocks with >=1 component annotated bact2 (|r|>=0.2)
+crosscohort_component_present,cmd,4,pb_ratio,,0.8,4.0,,5,fraction of cmd blocks with >=1 component annotated pb_ratio (|r|>=0.2)
+crosscohort_component_present,cmd,4,butyrate_et3,,0.2,1.0,,5,fraction of cmd blocks with >=1 component annotated butyrate_et3 (|r|>=0.2)
+crosscohort_component_present,cmd,4,undecidable_any,,0.2,1.0,,5,blocks with >=1 component below annotation threshold
+topdriver_freq,hmc,3,,unclassified|all_NA,28.0,0.020505113218673203,0.5192307692307693,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Bacteria.Pseudomonadota|unresolved_phylum,27.0,0.1826666195435339,0.5531914893617021,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Blautia,23.0,-0.07622703696387974,0.4883720930232558,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Faecalibacterium,19.0,0.3297249714319798,0.4838709677419355,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,[Ruminococcus] gnavus group,18.0,0.7328643633831874,0.6071428571428571,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Enterocloster,17.0,0.8458121811261877,1.0,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Staphylococcus,16.0,0.4635541010236437,0.6842105263157895,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,[Clostridium] innocuum group,15.0,0.5350628011241825,0.7333333333333333,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Anaerostipes,15.0,0.2867210632608386,0.5833333333333334,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,UCG-002,15.0,0.1320355522452667,0.5555555555555556,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Bacteria|unresolved_kingdom,15.0,0.0018053473761406916,0.5217391304347826,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Family XIII UCG-001,15.0,-0.5723369607359738,0.4583333333333333,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,UCG-005,14.0,0.01153853136642131,0.4166666666666667,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,Christensenellaceae R-7 group,14.0,-0.050848663525811334,0.42857142857142855,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,3,,UCG-003,14.0,-0.16004769095327814,0.47619047619047616,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq_pb_components,hmc,3,pb_ratio,Bacteroides,4.0,0.11969402907559006,0.6666666666666666,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Lachnoclostridium,2.0,0.8446880131747312,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Enterocloster,2.0,0.7961579063314868,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,unclassified|all_NA,2.0,0.38377410959067526,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Streptococcus,2.0,0.05810392361191574,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,NK4A214 group,2.0,-0.12351457525891696,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Bifidobacterium,2.0,-0.33264647835674427,0.3333333333333333,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Lachnospiraceae UCG-004,1.0,1.5164005012728523,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Staphylococcus,1.0,1.1878978106570348,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Enterococcus,1.0,1.1265476478639571,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Family XIII UCG-001,1.0,1.090464613015644,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Colidextribacter,1.0,0.9809826853691768,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Klebsiella,1.0,0.9652664862790792,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Bacteria|unresolved_kingdom,1.0,0.8851790587240319,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,3,pb_ratio,Sutterella,1.0,0.8793428787099746,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq,hmc,4,,Bacteria.Pseudomonadota|unresolved_phylum,29.0,0.05120922556684658,0.46551724137931033,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,unclassified|all_NA,28.0,-0.1279413751029472,0.45614035087719296,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Blautia,26.0,0.05514372139318287,0.5818181818181818,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Faecalibacterium,24.0,0.4096919140511076,0.55,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,[Ruminococcus] gnavus group,22.0,0.7551989105289711,0.6470588235294118,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,UCG-002,20.0,0.2894063555144263,0.6410256410256411,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Staphylococcus,19.0,0.6035133469904151,0.7083333333333334,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Enterocloster,19.0,0.5713757463210772,0.7727272727272727,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Thomasclavelia,19.0,0.533597734014677,0.782608695652174,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,[Clostridium] innocuum group,18.0,0.4714886257730946,0.6666666666666666,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,UCG-005,18.0,-0.025401239432682337,0.37037037037037035,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Ruminococcus,17.0,0.6293014253985986,0.7,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Anaerostipes,17.0,0.36467972588986364,0.6129032258064516,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,Christensenellaceae R-7 group,17.0,0.11156578158158707,0.4583333333333333,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,hmc,4,,UCG-003,17.0,-0.2135315420169522,0.41935483870967744,35,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq_pb_components,hmc,4,pb_ratio,Bacteroides,5.0,0.15336158140265668,0.625,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Incertae Sedis,3.0,-0.006060939715437641,0.6666666666666666,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,UCG-002,2.0,0.5909196587739677,1.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Segatella,2.0,0.3825060762507756,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Holdemanella,2.0,0.35050692298217556,0.6666666666666666,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Faecalibacterium,2.0,0.0064780460665235795,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,[Ruminococcus] gnavus group,2.0,-0.02398395243454904,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,NK4A214 group,2.0,-0.026974078426580783,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,[Eubacterium] xylanophilum group,2.0,-0.057095672514304335,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Gemmiger,2.0,-0.17625389515887016,0.5,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Flavonifractor,2.0,-0.5756297790147024,0.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Thomasclavelia,2.0,-0.7403069678241584,0.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,UCG-005,2.0,-0.92304507878308,0.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Streptococcus,1.0,1.2535097838622904,1.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,hmc,4,pb_ratio,Staphylococcus,1.0,1.1878978106570348,1.0,5,same but restricted to pb_ratio-dominant components
+topdriver_freq,cmd,3,,s__Ruminococcus_gnavus,5.0,0.8808010614321224,0.8,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Erysipelatoclostridium_ramosum,4.0,1.0223338718172592,0.8,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Eggerthella_lenta,4.0,0.23291543108735616,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Sellimonas_intestinalis,3.0,0.9886131361790267,0.75,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Blautia_sp_CAG_257,3.0,0.9556768261683081,0.6,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Clostridium_clostridioforme,3.0,0.8351787147105008,0.6,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Slackia_isoflavoniconvertens,3.0,0.6225232922179403,1.0,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Holdemanella_biformis,3.0,0.3803243070496777,0.75,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Prevotella_copri,3.0,0.24450349295147666,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Asaccharobacter_celatus,3.0,0.14400794347023382,0.6666666666666666,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Enterorhabdus_caecimuris,3.0,0.11552904142365614,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Catenibacterium_mitsuokai,3.0,0.06829459318885325,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Bacteroides_uniformis,3.0,0.020433340706445327,0.75,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Adlercreutzia_equolifaciens,3.0,-0.06148571456966584,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,3,,s__Gordonibacter_pamelaeae,3.0,-0.6831614667759377,0.0,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Slackia_isoflavoniconvertens,3.0,0.6225232922179403,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Holdemanella_biformis,3.0,0.3803243070496777,0.75,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Prevotella_copri,3.0,0.24450349295147666,0.5,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Catenibacterium_mitsuokai,3.0,0.06829459318885325,0.5,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Gordonibacter_pamelaeae,3.0,-0.6831614667759377,0.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Eggerthella_lenta,3.0,-0.7052624669874866,0.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Firmicutes_bacterium_CAG_95,2.0,0.6353761369365953,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Asaccharobacter_celatus,2.0,0.5524018750002098,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Ruminococcus_bicirculans,2.0,0.4678822883434751,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Fusicatenibacter_saccharivorans,2.0,0.44547679139636587,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Bacteroides_uniformis,2.0,0.42735759843169896,1.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Adlercreutzia_equolifaciens,2.0,0.14767726568380982,0.6666666666666666,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Clostridium_clostridioforme,2.0,-0.4462758155305173,0.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Flavonifractor_plautii,2.0,-0.5818040286515622,0.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,3,pb_ratio,s__Blautia_sp_CAG_257,2.0,-0.676435953012777,0.0,3,same but restricted to pb_ratio-dominant components
+topdriver_freq,cmd,4,,s__Oscillibacter_sp_57_20,5.0,-0.04195288640111968,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Clostridium_bolteae,4.0,0.5984809607784946,0.6,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Oscillibacter_sp_CAG_241,4.0,-0.10356798398707974,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Erysipelatoclostridium_ramosum,3.0,1.8049532039562548,1.0,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Sellimonas_intestinalis,3.0,1.7302992531134123,1.0,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Clostridium_clostridioforme,3.0,1.230780864960047,0.75,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Blautia_sp_CAG_257,3.0,1.1557028003788976,0.6,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Odoribacter_splanchnicus,3.0,0.33448568033556614,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Firmicutes_bacterium_CAG_110,3.0,0.2976294358969668,0.6,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Ruminococcus_gnavus,3.0,0.18539837310603063,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Butyrivibrio_crossotus,3.0,0.15675965271311215,0.5,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Prevotella_copri,3.0,0.134917532270533,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Methanobrevibacter_smithii,3.0,0.02312497495394088,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Firmicutes_bacterium_CAG_95,3.0,-0.010384744165415526,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq,cmd,4,,s__Firmicutes_bacterium_CAG_170,3.0,-0.048527774862541916,0.4,5,blocks where taxon in a component top-10 / mean signed z / enriched share
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Prevotella_copri,3.0,0.3753401001874984,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Firmicutes_bacterium_CAG_170,3.0,-0.1969840518008393,0.3333333333333333,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Catenibacterium_mitsuokai,2.0,0.7925731834616918,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Holdemanella_biformis,2.0,0.7631671678152578,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Flavonifractor_plautii,2.0,0.013604538400933786,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Slackia_isoflavoniconvertens,2.0,-0.008469292640916837,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Adlercreutzia_equolifaciens,2.0,-0.03685375623832371,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Asaccharobacter_celatus,2.0,-0.042271941225399984,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Eggerthella_lenta,2.0,-0.07804485109956139,0.5,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Firmicutes_bacterium_CAG_95,2.0,-0.11873240561245375,0.3333333333333333,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Methanobrevibacter_smithii,2.0,-0.5787223601172454,0.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Prevotella_stercorea,1.0,3.036180318889515,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Prevotella_sp_CAG_279,1.0,1.129861946111239,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Phascolarctobacterium_succinatutens,1.0,0.9230687043503214,1.0,4,same but restricted to pb_ratio-dominant components
+topdriver_freq_pb_components,cmd,4,pb_ratio,s__Bacteroides_ovatus,1.0,0.8158613838296538,1.0,4,same but restricted to pb_ratio-dominant components

@@ -1,0 +1,4 @@
+Base	Assay / resolution	Samples (in block universe)	Block definition	Blocks	Adjudicable (n ≥ 1,000)	Secondary tier (500 ≤ n < 1,000)	Below adjudication (200 ≤ n < 500)	Below machinery floor (n < 200)
+HMC v1.1.2 (16S genus base)	16S rRNA amplicon, genus	390,509 runs reprocessed (168,464)	study × country (482 studies, 69 countries)	569	35	40	137	357
+curatedMetagenomicData 3.20.1 (shotgun species base)	shotgun metagenome, species	22,588 samples (21,026)	study (86 studies)	86	5	4	17	60
+Total		189490		655	40	44	154	417
